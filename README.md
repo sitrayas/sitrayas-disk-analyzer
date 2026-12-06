@@ -97,6 +97,5 @@ Sitrayas
 
 MIT License.
 
-Copyright © 2026 SitrayasTech.
 
-Proyecto independiente sin afiliación con JAM Software ni TreeSize.
+Proyecto independiente.
