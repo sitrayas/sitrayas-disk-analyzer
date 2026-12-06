@@ -16,16 +16,7 @@ Sitrayas Disk Analyzer es una aplicación de escritorio para Linux, desarrollada
 - Análisis detallado del espacio en disco.
 - Exploración jerárquica de archivos y carpetas.
 - Visualización gráfica del almacenamiento.
-- Búsqueda de archivos de gran tamaño.
-- Filtrado por nombre, extensión y tamaño.
-- Detección de archivos duplicados mediante SHA-256.
-- Eliminación segura mediante la papelera.
-- Historial de análisis mediante SQLite.
-- Comparación del uso del almacenamiento.
-- Exportación de informes en PDF, Excel, HTML y CSV.
 - Interfaz gráfica en español.
-- Compatibilidad con parámetros de línea de comandos.
-- Automatización de análisis mediante Cron.
 - Funcionamiento sin conexión a Internet.
 
 ## Sistemas compatibles
