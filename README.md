@@ -9,7 +9,6 @@
 
 Sitrayas Disk Analyzer es una aplicación de escritorio para Linux, desarrollada para analizar, administrar y optimizar el espacio de almacenamiento de manera sencilla, eficiente y segura.
 
-Inspirada en las funcionalidades de TreeSize, constituye una alternativa independiente y nativa para Linux.
 
 ## Características
 
@@ -91,9 +90,7 @@ Se recomienda mantener copias de seguridad de la información importante.
 Proyecto en desarrollo activo. Las contribuciones, sugerencias y reportes de errores son bienvenidos.
 
 ## Desarrollador
-
-Pedro Josué Acuña Peña
-- Alias: Sitrayas
+Sitrayas
 
 
 ## Licencia
